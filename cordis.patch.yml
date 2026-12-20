@@ -1,0 +1,3 @@
+- insert:
+    - id: dshm-video-kit
+      name: '@local/dshm-video-kit'

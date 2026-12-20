@@ -1,0 +1,29 @@
+{
+  "name": "@local/dshm-video-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local video reader for DSHM: one read_video tool that samples frames inside the guest with ffmpeg and returns timestamped images, metadata, and embedded subtitles.",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "guest/worker.py"
+  ],
+  "engines": {
+    "dsh": "^0.2.3-alpha.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

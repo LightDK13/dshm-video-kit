@@ -1,0 +1,15 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vk-eye" x1="5" y1="18" x2="31" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69B9FF"/>
+      <stop offset="1" stop-color="#37A6B1"/>
+    </linearGradient>
+    <linearGradient id="vk-iris" x1="18" y1="12.7" x2="18" y2="23.3" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6B24A"/>
+      <stop offset="1" stop-color="#E9862B"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 9.2C11.3 9.2 6.1 13.2 4.5 18c1.6 4.8 6.8 8.8 13.5 8.8s11.9-4 13.5-8.8C29.9 13.2 24.7 9.2 18 9.2Z" stroke="url(#vk-eye)" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="18" cy="18" r="5.3" fill="url(#vk-iris)"/>
+  <path d="M16.4 15.3 21.4 18l-5 2.7v-5.4Z" fill="#FFFFFF"/>
+</svg>

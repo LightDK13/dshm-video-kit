@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local video reader",
+    "description": "Adds one read_video tool. Quick mode returns a timestamped contact sheet; detail mode returns individual frames at up to eight moments. Video processing uses ffmpeg inside the DSHM guest, with frames cached under .dsh-video-kit in the workspace. Only sampled frames are sent to the current model; audio is not transcribed. First use downloads ffmpeg once into the workspace cache. Requires an image-capable model."
+  }
+}

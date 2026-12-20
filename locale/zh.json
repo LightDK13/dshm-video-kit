@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "本地视频阅读",
+    "description": "新增一个 read_video 工具：quick 模式返回一张带时间码的总览图，detail 模式按最多 8 个时刻返回单帧。视频处理在 DSHM guest 中用 ffmpeg 完成，帧缓存放在工作区的 .dsh-video-kit 下；只有抽出的画面会发给当前模型，音频不转写。首次使用会往工作区缓存下载一次 ffmpeg。需要支持图片输入的模型。"
+  }
+}
